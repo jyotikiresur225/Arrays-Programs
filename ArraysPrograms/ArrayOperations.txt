@@ -1,0 +1,58 @@
+Question
+
+Write a Java program to create methods for reading and displaying the elements of an integer array.
+
+Explanation
+
+The program contains two static methods.
+
+1. readArray()
+
+This method is used to read the size and elements of an array from the user.
+
+First, a Scanner object is created to accept input.
+
+The user enters the size of the array.
+
+An integer array is created using the entered size.
+
+A for loop runs from 0 to ar.length-1 to read each element from the user and store it in the array.
+
+Finally, the method returns the array using the return statement.
+
+2. displayArray()
+
+This method accepts an integer array as an argument.
+
+A for loop runs from 0 to ar.length-1.
+
+During each iteration, the current array element is printed using System.out.print().
+
+Logic
+
+The readArray() method reads the array elements and returns the array.
+
+The displayArray() method receives the array and displays all its elements one by one.
+
+Both methods are static, so they can be called using the class name without creating an object of the class.
+
+Condition Explanation
+
+i < ar.length checks whether the current index is within the valid array range.
+
+The loop continues as long as i is less than the length of the array.
+
+The loop stops when i reaches ar.length, preventing access beyond the last valid index.
+
+Important Note
+
+This class only defines two methods. It does not contain a main() method, so it cannot be run directly as a standalone Java application.
+
+Another class containing main() must call these methods to read and display the array.
+
+Example Output
+Enter size of the array
+5
+10 20 30 40 50
+
+10 20 30 40 50
