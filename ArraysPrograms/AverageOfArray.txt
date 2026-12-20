@@ -1,0 +1,72 @@
+Question:
+Write a Java program to calculate the average of all elements in an array.
+
+Explanation:
+The program accepts the size of an array and its elements from the user. It calculates the sum of all array elements using a for loop and then divides the sum by the size of the array to calculate the average.
+
+Logic:
+1. Import the Scanner class to accept input from the user.
+2. Read the size of the array.
+3. Create an integer array with the given size.
+4. Use the first for loop to read all array elements.
+5. Initialize sum to 0.
+6. Use the second for loop to add all array elements to sum.
+7. Calculate the average by converting sum into float and dividing it by the array size.
+8. Display the average.
+9. Close the Scanner.
+
+Condition Explanation:
+1. i < ar.length:
+   Checks whether the loop index is within the valid array range. The loop continues until all elements are processed.
+
+2. sum = sum + ar[i]:
+   Adds the current array element to the sum.
+
+3. (float) sum / size:
+   Converts sum into a float before division so that the average can contain decimal values.
+
+Sample Output 1:
+
+enter the size of the array
+5
+enter the elements
+10
+20
+30
+40
+50
+average of array elements are=30.0
+
+Sample Output 2:
+
+enter the size of the array
+4
+enter the elements
+5
+10
+15
+20
+average of array elements are=12.5
+
+Sample Output 3:
+
+enter the size of the array
+3
+enter the elements
+10
+20
+25
+average of array elements are=18.333334
+
+Sample Output 4:
+
+enter the size of the array
+6
+enter the elements
+2
+4
+6
+8
+10
+12
+average of array elements are=7.0
