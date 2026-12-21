@@ -1,0 +1,93 @@
+Question:
+Write a Java program to search for an element in an array using Binary Search.
+
+Explanation:
+The program uses the Binary Search technique to find a particular element in an array. It compares the search element with the middle element of the array. If the element is found, its index is displayed. Otherwise, the search continues in either the left half or the right half of the array.
+
+Binary Search works only on sorted arrays.
+
+Logic:
+1. Call ArrayOperations.readArray() to read the array elements.
+2. Read the element to be searched from the user.
+3. Initialize s = 0 as the starting index.
+4. Initialize e = arr.length - 1 as the ending index.
+5. Initialize flag = false to indicate that the element has not been found.
+6. Use a while loop that runs as long as s <= e.
+7. Calculate the middle index using mid = (s + e) / 2.
+8. If the search element equals arr[mid], set flag to true, print the index and terminate the loop using break.
+9. If the search element is greater than arr[mid], update s = mid + 1 to search the right half.
+10. If the search element is smaller than arr[mid], update e = mid - 1 to search the left half.
+11. If flag remains false, print element not found.
+12. Close the Scanner.
+
+Condition Explanation:
+1. s <= e:
+   Checks whether the search range is valid.
+
+2. ele == arr[mid]:
+   Checks whether the middle element is equal to the search element.
+
+3. ele > arr[mid]:
+   If the search element is greater than the middle element, the search continues in the right half.
+
+4. ele < arr[mid]:
+   If the search element is smaller than the middle element, the search continues in the left half.
+
+5. flag == false:
+   Checks whether the element was not found in the array.
+
+6. break:
+   Terminates the loop when the element is found.
+
+
+Sample Output 1:
+
+Enter size of the array
+5
+10
+20
+30
+40
+50
+enter the element to be found in the array
+30
+element found at index:2
+
+Sample Output 2:
+
+Enter size of the array
+4
+5
+10
+15
+20
+enter the element to be found in the array
+5
+element found at index:0
+
+Sample Output 3:
+
+Enter size of the array
+5
+2
+4
+6
+8
+10
+enter the element to be found in the array
+7
+element not found
+
+Sample Output 4:
+
+Enter size of the array
+6
+1
+3
+5
+7
+9
+11
+enter the element to be found in the array
+11
+element found at index:5
