@@ -1,0 +1,113 @@
+Question:
+Write a Java program to find and print the common elements between two arrays only once.
+
+Explanation:
+The program reads two arrays from the user and identifies the elements that are present in both arrays. It uses nested for loops to compare the elements. An additional loop checks whether the current element has already appeared in the first array. This prevents duplicate common elements from being printed.
+
+Logic:
+1. Read the first array using ArrayOperations.readArray().
+2. Read the second array using ArrayOperations.readArray().
+3. Traverse the first array using the outer for loop.
+4. Initialize count = 0 for every element.
+5. Use another for loop with k < i to check whether the current element has appeared earlier in the first array.
+6. If a duplicate is found, increment count and terminate the inner loop using break.
+7. If count == 0, search for the current element in the second array.
+8. If a matching element is found, print it and terminate the search using break.
+9. Continue until all elements of the first array are checked.
+
+Condition Explanation:
+1. i < arr.length:
+   Traverses all elements of the first array.
+
+2. k < i:
+   Checks only the elements before the current position to identify duplicates.
+
+3. arr[i] == arr[k]:
+   Checks whether the current element has already appeared in the first array.
+
+4. count == 0:
+   Ensures that an element is checked for commonality only if it has not appeared earlier.
+
+5. j < brr.length:
+   Traverses the second array.
+
+6. arr[i] == brr[j]:
+   Checks whether the current element of the first array is present in the second array.
+
+7. break:
+   Terminates the loop after finding a duplicate or a matching element.
+
+Sample Output 1:
+
+Enter size of the array
+5
+10
+20
+30
+40
+50
+Enter size of the array
+4
+20
+30
+60
+70
+Common elements are:
+20 30
+
+Sample Output 2:
+
+Enter size of the array
+6
+10
+10
+20
+20
+30
+40
+Enter size of the array
+5
+10
+10
+20
+50
+60
+Common elements are:
+10 20
+
+Sample Output 3:
+
+Enter size of the array
+5
+1
+2
+3
+4
+5
+Enter size of the array
+4
+6
+7
+8
+9
+Common elements are:
+
+Sample Output 4:
+
+Enter size of the array
+6
+5
+5
+10
+15
+15
+20
+Enter size of the array
+5
+15
+20
+5
+5
+30
+Common elements are:
+5 15 20
