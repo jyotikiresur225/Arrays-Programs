@@ -1,0 +1,87 @@
+Question:
+Write a Java program to count the number of odd and even elements in an array.
+
+Explanation:
+The program accepts the size and elements of an array from the user. It traverses the array and checks whether each element is odd or even using the modulus operator (%). It maintains separate counters for odd and even numbers and displays their counts.
+
+Logic:
+1. Import the Scanner class to accept input from the user.
+2. Read the size of the array.
+3. Create an integer array of the given size.
+4. Use the first for loop to read all array elements.
+5. Initialize os = 0 to count odd numbers.
+6. Initialize es = 0 to count even numbers.
+7. Use the second for loop to traverse all array elements.
+8. Check whether the current element is divisible by 2.
+9. If the element is even, increment es by 1.
+10. Otherwise, increment os by 1.
+11. Display the odd count and even count.
+12. Close the Scanner.
+
+Condition Explanation:
+1. i < ar.length:
+   Checks whether the loop index is within the valid array range.
+
+2. ar[i] % 2 == 0:
+   Checks whether the current array element is divisible by 2. If the remainder is 0, the number is even.
+
+3. es++:
+   Increases the even count by 1.
+
+4. else:
+   Executes when the current element is odd.
+
+5. os++:
+   Increases the odd count by 1.
+
+Sample Output 1:
+
+enter the size of the array
+5
+enter the elements
+10
+15
+20
+25
+30
+odd count=2
+even count=3
+
+Sample Output 2:
+
+enter the size of the array
+6
+enter the elements
+1
+2
+3
+4
+5
+6
+odd count=3
+even count=3
+
+Sample Output 3:
+
+enter the size of the array
+4
+enter the elements
+11
+13
+17
+19
+odd count=4
+even count=0
+
+Sample Output 4:
+
+enter the size of the array
+5
+enter the elements
+2
+4
+6
+8
+10
+odd count=0
+even count=5
