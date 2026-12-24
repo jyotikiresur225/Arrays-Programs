@@ -1,0 +1,107 @@
+Question:
+Write a Java program to find the difference between the sum of odd numbers and the sum of even numbers in an array.
+
+Explanation:
+
+The program reads the size of an array and its elements from the user.
+
+It calculates the sum of odd numbers and the sum of even numbers separately.
+
+The variable os stores the sum of odd numbers.
+The variable es stores the sum of even numbers.
+
+The program checks every array element using the modulus operator (%).
+
+If ar[i] % 2 == 0, the number is even, so it is added to es.
+
+Otherwise, the number is odd, so it is added to os.
+
+Finally, the program calculates the absolute difference between both sums and displays the result.
+
+Logic:
+
+1. Read the array size.
+2. Read the array elements.
+3. Initialize os and es to zero.
+4. Traverse the array.
+5. Add even numbers to es.
+6. Add odd numbers to os.
+7. Calculate the difference between both sums.
+8. Display the result.
+
+Condition Explanation:
+
+if (ar[i] % 2 == 0)
+
+Checks whether the current element is even.
+
+Ternary operator:
+
+(os > es) ? os - es : es - os
+
+If os is greater than es, subtract es from os.
+Otherwise, subtract os from es.
+
+Sample Output 1:
+
+enter the size of the array
+5
+enter the elements
+10
+15
+20
+25
+30
+The difference between sum of odd numbers and even numbers in an array is:20
+
+Explanation:
+Odd sum = 15 + 25 = 40
+Even sum = 10 + 20 + 30 = 60
+Difference = 60 - 40 = 20
+
+Sample Output 2:
+
+enter the size of the array
+4
+enter the elements
+1
+2
+3
+4
+The difference between sum of odd numbers and even numbers in an array is:2
+
+Explanation:
+Odd sum = 1 + 3 = 4
+Even sum = 2 + 4 = 6
+Difference = 6 - 4 = 2
+
+Sample Output 3:
+
+enter the size of the array
+3
+enter the elements
+5
+10
+15
+The difference between sum of odd numbers and even numbers in an array is:10
+
+Explanation:
+Odd sum = 5 + 15 = 20
+Even sum = 10
+Difference = 20 - 10 = 10
+
+Sample Output 4:
+
+enter the size of the array
+4
+enter the elements
+2
+4
+6
+8
+The difference between sum of odd numbers and even numbers in an array is:20
+
+Explanation:
+Odd sum = 0
+Even sum = 2 + 4 + 6 + 8 = 20
+Difference = 20 - 0 = 20
