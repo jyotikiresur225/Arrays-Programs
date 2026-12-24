@@ -1,0 +1,119 @@
+Question:
+Write a Java program to find and print duplicate elements in an array.
+
+Explanation:
+
+The program uses nested for loops to find duplicate elements in an array.
+
+The array is read using ArrayOperations.readArray().
+
+The outer loop selects each array element one by one.
+
+The variable count is initialized to 1 because the selected element is already present once.
+
+The inner loop compares the selected element with the remaining elements of the array.
+
+Whenever a duplicate is found:
+1. The count is incremented.
+2. The duplicate occurrence is replaced with Integer.MIN_VALUE.
+
+After comparing the elements, the program checks whether count is greater than 1.
+
+If the condition is true and the current element is not Integer.MIN_VALUE, the element is printed.
+
+Logic:
+
+1. Read the array elements.
+2. Traverse the array using the outer loop.
+3. Initialize count to 1 for each selected element.
+4. Compare the selected element with the remaining elements using the inner loop.
+5. If a duplicate is found, increment count.
+6. Mark the duplicate occurrence using Integer.MIN_VALUE.
+7. If count is greater than 1, print the duplicate element.
+8. Continue until all array elements are checked.
+
+Important Variables:
+
+arr - Stores the array elements.
+
+i - Selects the current array element.
+
+j - Compares the current element with the remaining elements.
+
+count - Counts the occurrences of the selected element.
+
+Integer.MIN_VALUE - Used as a marker to identify duplicate occurrences that have already been processed.
+
+Sample Output 1:
+
+Enter size of the array
+7
+1
+2
+3
+2
+4
+3
+5
+2
+3
+
+Explanation:
+The duplicate elements are 2 and 3.
+Both are printed only once.
+
+Sample Output 2:
+
+Enter size of the array
+6
+10
+20
+30
+20
+40
+10
+10
+20
+
+Explanation:
+The duplicate elements are 10 and 20.
+Both are printed only once.
+
+Sample Output 3:
+
+Enter size of the array
+5
+1
+2
+3
+4
+5
+
+Explanation:
+There are no duplicate elements.
+No duplicate values are printed.
+
+Sample Output 4:
+
+Enter size of the array
+6
+0
+5
+0
+10
+5
+0
+0
+5
+
+Explanation:
+The duplicate elements are 0 and 5.
+Both are printed only once.
+
+Time Complexity:
+
+O(n²) - The program uses nested loops to compare array elements.
+
+Space Complexity:
+
+O(1) - The program modifies the existing array and does not use an additional array.
