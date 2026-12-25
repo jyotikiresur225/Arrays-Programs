@@ -1,0 +1,159 @@
+Question:
+Write a Java program to sort an array in ascending order using the Insertion Sort technique.
+
+Explanation:
+
+The program reads array elements using ArrayOperations.readArray().
+
+It calls the isInsertionSort() method to sort the array.
+
+Insertion Sort works by dividing the array into a sorted portion and an unsorted portion.
+
+Initially, the first element is considered sorted.
+
+The outer loop starts from index 1 and selects each element from the unsorted portion.
+
+The selected element is stored in the temp variable.
+
+The inner while loop compares temp with the elements before it.
+
+If the previous element is greater than temp, that element is shifted one position towards the right.
+
+Once the correct position is found, temp is inserted into that position.
+
+This process continues until the entire array is sorted.
+
+Finally, ArrayOperations.displayArray() displays the sorted array.
+
+Logic:
+
+1. Read the array elements.
+2. Call the isInsertionSort() method.
+3. Start the outer loop from index 1.
+4. Store the current element in temp.
+5. Initialize j to i - 1.
+6. Compare the previous elements with temp.
+7. If arr[j] is greater than temp, shift arr[j] one position to the right.
+8. Decrement j to check the previous element.
+9. Insert temp at arr[j + 1].
+10. Repeat until all elements are sorted.
+11. Display the sorted array.
+
+Important Variables:
+
+arr - Stores the array elements.
+
+i - Selects the current element from the unsorted portion.
+
+temp - Temporarily stores the element that needs to be inserted.
+
+j - Moves backwards through the sorted portion to find the correct position.
+
+Condition Explanation:
+
+while (j >= 0 && arr[j] > temp)
+
+The first condition j >= 0 checks that the index does not become negative.
+
+The second condition arr[j] > temp checks whether the previous element is greater than the selected element.
+
+Both conditions must be true to continue shifting elements.
+
+Sample Output 1:
+
+Enter size of the array
+5
+5
+3
+4
+1
+2
+1 2 3 4 5
+
+Explanation:
+
+Initial array: 5 3 4 1 2
+
+Pass 1: Insert 3 into its correct position.
+Array: 3 5 4 1 2
+
+Pass 2: Insert 4 into its correct position.
+Array: 3 4 5 1 2
+
+Pass 3: Insert 1 into its correct position.
+Array: 1 3 4 5 2
+
+Pass 4: Insert 2 into its correct position.
+Array: 1 2 3 4 5
+
+Sample Output 2:
+
+Enter size of the array
+5
+10
+8
+6
+4
+2
+2 4 6 8 10
+
+Explanation:
+
+Initial array: 10 8 6 4 2
+
+Pass 1: 8 10 6 4 2
+Pass 2: 6 8 10 4 2
+Pass 3: 4 6 8 10 2
+Pass 4: 2 4 6 8 10
+
+Sample Output 3:
+
+Enter size of the array
+5
+1
+2
+3
+4
+5
+1 2 3 4 5
+
+Explanation:
+
+The array is already sorted in ascending order.
+No shifting is required.
+
+Sample Output 4:
+
+Enter size of the array
+5
+9
+7
+7
+3
+1
+1 3 7 7 9
+
+Explanation:
+
+The program sorts the elements in ascending order.
+Duplicate elements are also maintained.
+
+Important Note:
+
+Insertion Sort modifies the original array.
+
+The condition j >= 0 prevents ArrayIndexOutOfBoundsException when the loop moves backwards.
+
+The algorithm is stable because equal elements retain their original relative order.
+
+Time Complexity:
+
+Best Case: O(n) - When the array is already sorted.
+
+Average Case: O(n²) - Elements may need to be shifted multiple times.
+
+Worst Case: O(n²) - When the array is sorted in descending order.
+
+Space Complexity:
+
+O(1) - No additional array is created.
