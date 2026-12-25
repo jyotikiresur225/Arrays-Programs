@@ -1,0 +1,152 @@
+Question:
+Write a Java program to insert an element at a specified index in the same array without creating another array.
+
+Explanation:
+
+The program creates an array with the size entered by the user.
+
+It reads only size - 1 existing elements because one position is reserved for the new element.
+
+The program then reads the index where the new element should be inserted and the element to be inserted.
+
+It checks whether the given index is valid.
+
+If the index is invalid, it prints "Invalid Index".
+
+Otherwise, it shifts the existing elements one position towards the right to create space for the new element.
+
+Finally, it inserts the new element at the specified index and displays the updated array.
+
+Logic:
+
+1. Read the array size.
+2. Create an array of the given size.
+3. Read size - 1 existing elements.
+4. Read the index value.
+5. Read the element to be inserted.
+6. Check whether the index is less than 0 or greater than or equal to the array length.
+7. If the index is invalid, print "Invalid Index".
+8. Otherwise, initialize j to arr.length - 2.
+9. Shift elements one position to the right while j is greater than or equal to the insertion index.
+10. Insert the new element at arr[index].
+11. Display the updated array.
+
+Important Variables:
+
+sc - Scanner object used to read input.
+
+size - Stores the size of the array.
+
+arr - Stores the existing elements and the newly inserted element.
+
+index - Stores the position where the new element should be inserted.
+
+ele - Stores the new element to be inserted.
+
+j - Used to shift existing elements towards the right.
+
+Condition Explanation:
+
+if (index < 0 || index >= arr.length)
+
+Checks whether the given index is invalid.
+
+while (j >= index)
+
+Repeats the shifting operation until the insertion position is available.
+
+arr[j + 1] = arr[j];
+
+Moves the current element one position towards the right.
+
+arr[index] = ele;
+
+Inserts the new element at the specified index.
+
+Sample Output 1:
+
+Enter the size of an Array
+5
+10
+20
+30
+40
+Enter the index value
+2
+Enter the element
+99
+10 20 99 30 40
+
+Explanation:
+The new element 99 is inserted at index 2.
+The elements 30 and 40 are shifted towards the right.
+
+Sample Output 2:
+
+Enter the size of an Array
+4
+5
+10
+15
+Enter the index value
+0
+Enter the element
+2
+2 5 10 15
+
+Explanation:
+The new element 2 is inserted at index 0.
+All existing elements are shifted one position towards the right.
+
+Sample Output 3:
+
+Enter the size of an Array
+5
+10
+20
+30
+40
+Enter the index value
+4
+Enter the element
+50
+10 20 30 40 50
+
+Explanation:
+The new element 50 is inserted at the last index.
+No shifting is required.
+
+Sample Output 4:
+
+Enter the size of an Array
+4
+10
+20
+30
+Enter the index value
+5
+Enter the element
+99
+Invalid Index
+
+Explanation:
+The array length is 4, so valid indexes are 0, 1, 2 and 3.
+Index 5 is invalid.
+
+Important Note:
+
+Array indexes start from 0.
+
+The valid insertion index range is 0 to arr.length - 1.
+
+The program inserts the element in the same array without creating another array.
+
+The array must have enough capacity for the new element. This program reserves one position by reading only size - 1 existing elements.
+
+Time Complexity:
+
+O(n) - In the worst case, all existing elements may need to be shifted.
+
+Space Complexity:
+
+O(1) - No additional array is created.
