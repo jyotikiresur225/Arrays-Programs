@@ -1,0 +1,142 @@
+Question:
+Write a Java program to find the frequency of every element in an array.
+
+Explanation:
+
+The program reads array elements using ArrayOperations.readArray().
+
+It uses nested for loops to find how many times each element occurs in the array.
+
+The outer loop selects each element one by one.
+
+The variable count is initialized to 1 because the selected element is already present once.
+
+The inner loop compares the selected element with the remaining elements.
+
+Whenever a matching element is found:
+1. The count is incremented.
+2. The duplicate occurrence is replaced with Integer.MIN_VALUE.
+
+After checking the remaining elements, the program prints the selected element and its frequency if it has not already been marked.
+
+Unlike FrequencyOfDuplicateElementsOnly, this program prints the frequency of every distinct element, including elements that occur only once.
+
+Logic:
+
+1. Read the array elements.
+2. Traverse the array using the outer loop.
+3. Initialize count to 1.
+4. Compare the current element with the remaining elements.
+5. If a matching element is found, increment count.
+6. Mark the duplicate occurrence using Integer.MIN_VALUE.
+7. Check whether the current element is already marked.
+8. Print the element and its frequency.
+9. Repeat until all elements are processed.
+
+Important Variables:
+
+arr - Stores the array elements.
+
+i - Selects the current array element.
+
+j - Compares the current element with the remaining elements.
+
+count - Stores the frequency of the selected element.
+
+Integer.MIN_VALUE - Used as a marker for duplicate occurrences that have already been counted.
+
+Sample Output 1:
+
+Enter size of the array
+7
+2
+3
+2
+4
+3
+2
+5
+2 count is:3
+3 count is:2
+4 count is:1
+5 count is:1
+
+Explanation:
+2 occurs 3 times.
+3 occurs 2 times.
+4 occurs 1 time.
+5 occurs 1 time.
+
+Sample Output 2:
+
+Enter size of the array
+6
+10
+20
+30
+20
+40
+10
+10 count is:2
+20 count is:2
+30 count is:1
+40 count is:1
+
+Explanation:
+10 occurs 2 times.
+20 occurs 2 times.
+30 occurs 1 time.
+40 occurs 1 time.
+
+Sample Output 3:
+
+Enter size of the array
+5
+1
+2
+3
+4
+5
+1 count is:1
+2 count is:1
+3 count is:1
+4 count is:1
+5 count is:1
+
+Explanation:
+Every element occurs only once.
+
+Sample Output 4:
+
+Enter size of the array
+8
+5
+5
+5
+10
+10
+20
+20
+20
+5 count is:3
+10 count is:2
+20 count is:3
+
+Explanation:
+5 occurs 3 times.
+10 occurs 2 times.
+20 occurs 3 times.
+
+Important Note:
+
+The program modifies the original array by replacing duplicate occurrences with Integer.MIN_VALUE.
+
+The input should not contain Integer.MIN_VALUE because it is used as a marker.
+
+Time Complexity:
+
+O(n²) - The program uses nested loops to compare array elements.
+
+Space Complexity:
+
+O(1) - The program modifies the existing array without creating another array.
