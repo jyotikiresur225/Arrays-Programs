@@ -1,0 +1,123 @@
+Question:
+Write a Java program to find the factorial of each element in an array.
+
+Explanation:
+
+The program reads an array using ArrayOperations.readArray().
+
+It calculates the factorial of each element separately using nested for loops.
+
+The outer loop selects each element from the array.
+
+The variable fact is initialized to 1 inside the outer loop because every element needs an independent factorial calculation.
+
+The inner loop multiplies all numbers from 1 up to the selected array element.
+
+After calculating the factorial, the result is stored back into the same array position.
+
+Finally, ArrayOperations.displayArray() displays the updated array.
+
+Logic:
+
+1. Read the array elements.
+2. Traverse the array using the outer loop.
+3. Initialize fact to 1 for every element.
+4. Run the inner loop from 1 to the current array element.
+5. Multiply fact by the loop variable.
+6. Store the factorial result in the current array position.
+7. Repeat for all elements.
+8. Display the updated array.
+
+Important Variables:
+
+arr - Stores the array elements and their factorial results.
+
+i - Selects each array element.
+
+j - Iterates from 1 to the current array element.
+
+fact - Stores the factorial calculated for each element.
+
+Sample Output 1:
+
+Enter size of the array
+3
+3
+4
+2
+
+Output:
+6 24 2
+
+Explanation:
+3! = 6
+4! = 24
+2! = 2
+
+Sample Output 2:
+
+Enter size of the array
+4
+1
+2
+3
+5
+
+Output:
+1 2 6 120
+
+Explanation:
+1! = 1
+2! = 2
+3! = 6
+5! = 120
+
+Sample Output 3:
+
+Enter size of the array
+3
+0
+1
+4
+
+Output:
+1 1 24
+
+Explanation:
+0! = 1
+1! = 1
+4! = 24
+
+Sample Output 4:
+
+Enter size of the array
+3
+2
+3
+6
+
+Output:
+2 6 720
+
+Explanation:
+2! = 2
+3! = 6
+6! = 720
+
+Important Note:
+
+The program uses the int datatype.
+
+The maximum factorial that can be stored correctly in a Java int is 12!.
+
+13! and larger factorials exceed the int range and cause integer overflow.
+
+Negative numbers are not valid factorial inputs.
+
+Time Complexity:
+
+O(n × m), where n is the number of array elements and m is the largest element, because every element is processed using an inner loop.
+
+Space Complexity:
+
+O(1), because the program modifies the existing array without creating another array.
