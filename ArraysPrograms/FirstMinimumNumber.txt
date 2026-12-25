@@ -1,0 +1,100 @@
+Question:
+Write a Java program to find the first minimum number (smallest element) in an array.
+
+Explanation:
+
+The program reads array elements using ArrayOperations.readArray().
+
+The variable fmin is initialized with the first element of the array.
+
+The for loop starts from index 1 because the first element is already considered as the minimum.
+
+Each remaining element is compared with fmin.
+
+If the current element is smaller than fmin, the value of fmin is updated.
+
+After checking all elements, the program displays the minimum element.
+
+Logic:
+
+1. Read the array elements.
+2. Initialize fmin with arr[0].
+3. Traverse the array from index 1.
+4. Compare each element with fmin.
+5. If the current element is smaller, update fmin.
+6. Continue until all elements are checked.
+7. Print the minimum element.
+
+Important Variables:
+
+arr - Stores the array elements.
+
+i - Represents the array index.
+
+fmin - Stores the smallest element found so far.
+
+Sample Output 1:
+
+Enter size of the array
+5
+10
+5
+20
+3
+15
+first minimum element in the array is:3
+
+Explanation:
+The smallest element is 3.
+
+Sample Output 2:
+
+Enter size of the array
+4
+25
+10
+5
+15
+first minimum element in the array is:5
+
+Explanation:
+The smallest element is 5.
+
+Sample Output 3:
+
+Enter size of the array
+5
+-2
+-10
+0
+8
+-5
+first minimum element in the array is:-10
+
+Explanation:
+The smallest element is -10.
+
+Sample Output 4:
+
+Enter size of the array
+4
+7
+7
+7
+7
+first minimum element in the array is:7
+
+Explanation:
+All elements are equal, so the minimum element is 7.
+
+Important Note:
+
+The array must contain at least one element because the program accesses arr[0].
+
+Time Complexity:
+
+O(n) - The program traverses the array once.
+
+Space Complexity:
+
+O(1) - Only one extra variable, fmin, is used.
