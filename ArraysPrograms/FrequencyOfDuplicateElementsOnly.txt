@@ -1,0 +1,130 @@
+Question:
+Write a Java program to find the frequency of duplicate elements in an array and print only the duplicate elements with their counts.
+
+Explanation:
+
+The program reads array elements using ArrayOperations.readArray().
+
+It uses nested for loops to identify duplicate elements and calculate their frequency.
+
+The outer loop selects each element one by one.
+
+The variable count is initialized to 1 because the selected element is already present once.
+
+The inner loop compares the selected element with the remaining elements.
+
+Whenever a duplicate is found:
+1. The count is incremented.
+2. The duplicate occurrence is replaced with Integer.MIN_VALUE.
+
+After checking the remaining elements, the program checks whether count is greater than 1.
+
+If the condition is true and the current element is not Integer.MIN_VALUE, the element and its frequency are printed.
+
+Logic:
+
+1. Read the array elements.
+2. Traverse the array using the outer loop.
+3. Initialize count to 1.
+4. Compare the current element with the remaining elements.
+5. If a duplicate is found, increment count.
+6. Mark the duplicate occurrence using Integer.MIN_VALUE.
+7. Check whether count is greater than 1.
+8. Print the duplicate element and its frequency.
+9. Repeat until all elements are checked.
+
+Important Variables:
+
+arr - Stores the array elements.
+
+i - Selects the current array element.
+
+j - Compares the current element with the remaining elements.
+
+count - Stores the frequency of the selected element.
+
+Integer.MIN_VALUE - Used as a marker for duplicate occurrences that have already been counted.
+
+Sample Output 1:
+
+Enter size of the array
+7
+2
+3
+2
+4
+3
+2
+5
+2 Count:3
+3 Count:2
+
+Explanation:
+2 occurs 3 times.
+3 occurs 2 times.
+Both duplicate elements are printed with their frequencies.
+
+Sample Output 2:
+
+Enter size of the array
+6
+10
+20
+30
+20
+40
+10
+10 Count:2
+20 Count:2
+
+Explanation:
+10 occurs 2 times.
+20 occurs 2 times.
+
+Sample Output 3:
+
+Enter size of the array
+5
+1
+2
+3
+4
+5
+
+Explanation:
+There are no duplicate elements, so nothing is printed after reading the array.
+
+Sample Output 4:
+
+Enter size of the array
+8
+5
+5
+5
+10
+10
+20
+20
+20
+5 Count:3
+10 Count:2
+20 Count:3
+
+Explanation:
+5 occurs 3 times.
+10 occurs 2 times.
+20 occurs 3 times.
+
+Important Note:
+
+The program modifies the original array by replacing duplicate occurrences with Integer.MIN_VALUE.
+
+The input should not contain Integer.MIN_VALUE because it is used as a marker.
+
+Time Complexity:
+
+O(n²) - The program uses nested loops to compare array elements.
+
+Space Complexity:
+
+O(1) - The program modifies the existing array without creating another array.
