@@ -1,0 +1,103 @@
+Question:
+Write a Java program to find the sum of the two largest elements in an array using Insertion Sort.
+
+Explanation:
+The program reads an integer array using ArrayOperations.readArray().
+
+It calls the isInsertionSort() method to sort the array in ascending order.
+
+Insertion Sort works by taking one element at a time and placing it in its correct position among the previously sorted elements.
+
+After sorting, the two largest elements will be present at the last two positions of the array.
+
+The program adds these two elements and prints their sum.
+
+Logic:
+1. Read the array.
+2. Call the isInsertionSort() method.
+3. Start the for loop from index 1.
+4. Store the current element in temp.
+5. Compare temp with the elements before it.
+6. Shift larger elements one position to the right.
+7. Insert temp into its correct position.
+8. Display the sorted array.
+9. Add the last two elements of the sorted array.
+10. Print their sum.
+
+Condition Explanation:
+
+while (j >= 0 && arr[j] > temp)
+
+This condition checks two things:
+
+1. j >= 0 ensures that the index does not go below zero.
+2. arr[j] > temp checks whether the previous element is greater than the current element.
+
+If both conditions are true, the previous element is shifted one position to the right.
+
+Important Variables:
+
+arr - Stores the array elements.
+
+temp - Stores the current element being inserted into its correct position.
+
+i - Represents the current element's index.
+
+j - Moves backwards through the already sorted portion of the array.
+
+sum - Stores the sum of the two largest elements.
+
+Sample Output 1:
+
+Enter size of the array
+5
+10
+40
+20
+50
+30
+[10, 20, 30, 40, 50]
+sum of largest elements in the array=90
+
+Sample Output 2:
+
+Enter size of the array
+4
+5
+15
+25
+10
+[5, 10, 15, 25]
+sum of largest elements in the array=40
+
+Sample Output 3:
+
+Enter size of the array
+5
+-10
+-5
+-20
+-2
+-15
+[-20, -15, -10, -5, -2]
+sum of largest elements in the array=-7
+
+Sample Output 4:
+
+Enter size of the array
+4
+100
+50
+200
+150
+[50, 100, 150, 200]
+sum of largest elements in the array=350
+
+Time Complexity:
+O(n²) - Insertion Sort takes O(n²) time in the average and worst cases.
+
+Space Complexity:
+O(1) - Sorting is performed in the same array without using another array.
+
+Note:
+The array must contain at least two elements because the program accesses arr[arr.length-2] and arr[arr.length-1].
