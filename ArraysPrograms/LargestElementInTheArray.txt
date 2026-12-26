@@ -1,0 +1,88 @@
+Question:
+Write a Java program to find the largest element in an array.
+
+Explanation:
+The program reads an integer array using ArrayOperations.readArray().
+
+It assumes that the first element of the array is the largest element and stores it in the variable flarge.
+
+Then it uses a for loop starting from index 1 to compare the remaining elements with flarge.
+
+Whenever an element is greater than flarge, the value of flarge is updated with that element.
+
+After completing all comparisons, the program prints the largest element.
+
+Logic:
+1. Read the array.
+2. Assume the first element is the largest.
+3. Start the for loop from index 1.
+4. Compare each element with flarge.
+5. If the current element is greater than flarge, update flarge.
+6. Print the final value of flarge.
+
+Condition Explanation:
+
+if (arr[i] > flarge)
+
+This condition checks whether the current array element is greater than the largest element found so far.
+
+If the condition is true, flarge is updated with arr[i].
+
+Important Variables:
+
+arr - Stores the array elements.
+
+flarge - Stores the largest element found so far.
+
+i - Used as the array index in the for loop.
+
+Sample Output 1:
+
+Enter size of the array
+5
+10
+20
+5
+40
+30
+largest element in the array is:40
+
+Sample Output 2:
+
+Enter size of the array
+4
+5
+15
+25
+10
+largest element in the array is:25
+
+Sample Output 3:
+
+Enter size of the array
+5
+-10
+-5
+-20
+-2
+-15
+largest element in the array is:-2
+
+Sample Output 4:
+
+Enter size of the array
+4
+50
+50
+20
+10
+largest element in the array is:50
+
+Time Complexity:
+O(n) - The program visits each array element once.
+
+Space Complexity:
+O(1) - Only one extra variable, flarge, is used.
+
+Note:
+The array must contain at least one element because the program accesses arr[0].
