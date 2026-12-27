@@ -1,0 +1,97 @@
+Question:
+Write a Java program to left rotate an array by one position.
+
+Explanation:
+The program reads an integer array using ArrayOperations.readArray().
+
+First, it stores the first element of the array in a temporary variable called temp.
+
+Then, it uses a while loop to shift every remaining element one position towards the left.
+
+After shifting all elements, it places the stored first element at the last position of the array.
+
+Finally, it displays the left-rotated array.
+
+Logic:
+1. Read the array.
+2. Store the first element in temp.
+3. Initialize j = 1.
+4. Start the while loop while j is less than the array length.
+5. Move arr[j] to arr[j-1].
+6. Increment j.
+7. Place temp at the last index.
+8. Display the rotated array.
+
+Condition Explanation:
+
+while (j < arr.length)
+
+This condition ensures that the loop continues until all elements after the first element have been shifted one position to the left.
+
+Statement Explanation:
+
+arr[j-1] = arr[j];
+
+Copies the current element into the previous position.
+
+arr[arr.length-1] = temp;
+
+Places the original first element at the last position after shifting is completed.
+
+Important Variables:
+
+arr - Stores the array elements.
+
+temp - Temporarily stores the first element.
+
+j - Used to access and shift the array elements.
+
+Sample Output 1:
+
+Enter size of the array
+5
+10
+20
+30
+40
+50
+[20, 30, 40, 50, 10]
+
+Sample Output 2:
+
+Enter size of the array
+4
+5
+10
+15
+20
+[10, 15, 20, 5]
+
+Sample Output 3:
+
+Enter size of the array
+3
+100
+200
+300
+[200, 300, 100]
+
+Sample Output 4:
+
+Enter size of the array
+5
+1
+2
+3
+4
+5
+[2, 3, 4, 5, 1]
+
+Time Complexity:
+O(n) - Every array element is visited once.
+
+Space Complexity:
+O(1) - Only one extra variable, temp, is used.
+
+Note:
+If the array contains only one element, the array remains unchanged. The array must contain at least one element because the program accesses arr[0].
