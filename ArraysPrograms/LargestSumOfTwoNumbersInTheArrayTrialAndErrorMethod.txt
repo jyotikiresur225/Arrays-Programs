@@ -1,0 +1,108 @@
+Question:
+Write a Java program to find the largest sum of two different elements in an array using the Trial and Error method.
+
+Explanation:
+The program reads an integer array using ArrayOperations.readArray().
+
+It initializes sum with the addition of the first two elements.
+
+It uses two nested for loops to generate all possible pairs of different elements.
+
+The outer loop selects the first element, and the inner loop selects the second element.
+
+For every pair, the program calculates their sum and compares it with the current sum.
+
+If the new pair sum is greater than the current sum, the sum variable is updated.
+
+After checking all possible pairs, the program prints the maximum sum.
+
+Logic:
+1. Read the array.
+2. Initialize sum with the addition of the first two elements.
+3. Start the outer loop from index 0.
+4. Start the inner loop from i + 1.
+5. Add the two selected elements.
+6. Compare their sum with the current sum.
+7. If the new sum is greater, update sum.
+8. Repeat until all possible pairs are checked.
+9. Print the largest sum.
+
+Condition Explanation:
+
+if (arr[i] + arr[j] > sum)
+
+This condition checks whether the sum of the current pair is greater than the maximum sum found so far.
+
+If the condition is true, the current pair's sum is stored in sum.
+
+Loop Explanation:
+
+for (int i = 0; i < arr.length; i++)
+
+Selects the first element of the pair.
+
+for (int j = i + 1; j < arr.length; j++)
+
+Selects the second element. Starting from i + 1 ensures that the same element is not added to itself and each pair is checked only once.
+
+Important Variables:
+
+arr - Stores the array elements.
+
+sum - Stores the maximum pair sum found so far.
+
+i - Represents the index of the first element.
+
+j - Represents the index of the second element.
+
+Sample Output 1:
+
+Enter size of the array
+5
+10
+20
+30
+40
+50
+Sum of the two largest elements in the array: 90
+
+Sample Output 2:
+
+Enter size of the array
+4
+5
+15
+25
+10
+Sum of the two largest elements in the array: 40
+
+Sample Output 3:
+
+Enter size of the array
+3
+-10
+-20
+-30
+Sum of the two largest elements in the array: -30
+
+Sample Output 4:
+
+Enter size of the array
+5
+100
+50
+200
+150
+75
+Sum of the two largest elements in the array: 350
+
+Time Complexity:
+O(n²) - Two nested loops are used to check all possible pairs.
+
+Space Complexity:
+O(1) - Only a few extra variables are used.
+
+Note:
+The array must contain at least two elements.
+
+This method checks every possible pair, so it is called the Trial and Error method.
