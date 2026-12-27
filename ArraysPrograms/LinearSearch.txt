@@ -1,0 +1,117 @@
+Question:
+Write a Java program to search for an element in an array using Linear Search.
+
+Explanation:
+The program reads an integer array using ArrayOperations.readArray().
+
+It asks the user to enter the element to be searched.
+
+A boolean variable named flag is initialized to false. It indicates whether the element is found or not.
+
+The program uses a for loop to check each array element one by one.
+
+If the entered element matches an array element:
+1. The flag is changed to true.
+2. The index of the element is displayed.
+3. The break statement terminates the loop.
+
+After the loop, if the flag is still false, the program prints that the element was not found.
+
+Logic:
+1. Read the array.
+2. Read the element to be searched.
+3. Initialize flag to false.
+4. Start the for loop from index 0.
+5. Compare the search element with each array element.
+6. If both are equal, set flag to true.
+7. Print the index and stop the loop using break.
+8. If flag remains false, print element not found.
+
+Condition Explanation:
+
+if (ele == arr[i])
+
+This condition checks whether the search element is equal to the current array element.
+
+If the condition is true, the element is found.
+
+if (flag == false)
+
+This condition checks whether the element was not found after completing the loop.
+
+Important Variables:
+
+arr - Stores the array elements.
+
+ele - Stores the element entered by the user for searching.
+
+flag - Indicates whether the element is found or not.
+
+i - Represents the current array index.
+
+sc - Scanner object used to read user input.
+
+Sample Output 1:
+
+Enter size of the array
+5
+10
+20
+30
+40
+50
+enter the element to be found in the array
+30
+element found at index:2
+
+Sample Output 2:
+
+Enter size of the array
+4
+5
+10
+15
+20
+enter the element to be found in the array
+15
+element found at index:2
+
+Sample Output 3:
+
+Enter size of the array
+5
+1
+2
+3
+4
+5
+enter the element to be found in the array
+8
+element not found
+
+Sample Output 4:
+
+Enter size of the array
+4
+10
+20
+10
+30
+enter the element to be found in the array
+10
+element found at index:0
+
+Time Complexity:
+Best Case: O(1) - The element is found at the first position.
+
+Average Case: O(n) - Several elements may need to be checked.
+
+Worst Case: O(n) - The element is at the last position or is not present.
+
+Space Complexity:
+O(1) - No additional array is created.
+
+Note:
+Linear Search works on both sorted and unsorted arrays.
+
+If duplicate elements are present, this program displays only the index of the first occurrence because it uses break.
