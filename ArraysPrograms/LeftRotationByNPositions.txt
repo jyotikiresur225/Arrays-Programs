@@ -1,0 +1,137 @@
+Question:
+Write a Java program to left rotate an array by N positions.
+
+Explanation:
+The program reads an integer array using ArrayOperations.readArray().
+
+It then asks the user to enter the number of rotations.
+
+The program calculates the effective number of rotations using:
+
+rotations = n % arr.length
+
+This is done because rotating an array by its length brings it back to its original position.
+
+The program uses a while loop to perform left rotation one position at a time.
+
+In each iteration:
+1. The first element is stored in temp.
+2. All remaining elements are shifted one position to the left.
+3. The stored first element is placed at the last position.
+4. The rotations variable is decreased by one.
+5. The updated array and rotation count are displayed.
+
+After completing all rotations, the final array is displayed.
+
+Logic:
+1. Read the array.
+2. Read the number of rotations N.
+3. Calculate N % array length.
+4. Repeat the left rotation while rotations is greater than zero.
+5. Store the first element in temp.
+6. Shift all remaining elements one position to the left.
+7. Place temp at the last position.
+8. Decrease rotations by one.
+9. Display the array after each rotation.
+10. Display the final array.
+
+Condition Explanation:
+
+while (rotations > 0)
+
+This condition checks whether any rotations are still remaining.
+
+The loop continues until all required rotations are completed.
+
+Why do we use n % arr.length?
+
+If an array contains 5 elements:
+- 5 rotations produce the original array.
+- 6 rotations are equivalent to 1 rotation.
+- 7 rotations are equivalent to 2 rotations.
+
+Therefore, modulo (%) helps reduce unnecessary rotations.
+
+Important Variables:
+
+arr - Stores the array elements.
+
+n - Stores the number of rotations entered by the user.
+
+rotations - Stores the effective number of rotations remaining.
+
+temp - Temporarily stores the first element.
+
+j - Used to shift array elements.
+
+i - Displays the rotation number.
+
+Sample Output 1:
+
+Enter size of the array
+5
+10
+20
+30
+40
+50
+enter the number of rotations
+2
+[20, 30, 40, 50, 10] 1
+--------------------
+[30, 40, 50, 10, 20] 2
+--------------------
+[30, 40, 50, 10, 20]
+
+Sample Output 2:
+
+Enter size of the array
+4
+5
+10
+15
+20
+enter the number of rotations
+1
+[10, 15, 20, 5] 1
+--------------------
+[10, 15, 20, 5]
+
+Sample Output 3:
+
+Enter size of the array
+5
+1
+2
+3
+4
+5
+enter the number of rotations
+5
+[1, 2, 3, 4, 5]
+
+Sample Output 4:
+
+Enter size of the array
+5
+10
+20
+30
+40
+50
+enter the number of rotations
+7
+[20, 30, 40, 50, 10] 1
+--------------------
+[30, 40, 50, 10, 20] 2
+--------------------
+[30, 40, 50, 10, 20]
+
+Time Complexity:
+O(n × r) - Each rotation takes O(n) time, where r is the effective number of rotations.
+
+Space Complexity:
+O(1) - Only a few extra variables are used.
+
+Note:
+The array must contain at least one element, and the number of rotations must be non-negative.
