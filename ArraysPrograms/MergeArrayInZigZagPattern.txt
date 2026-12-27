@@ -1,0 +1,136 @@
+Question:
+Write a Java program to merge two arrays in a Zig-Zag Pattern.
+
+Explanation:
+The program reads two integer arrays using ArrayOperations.readArray().
+
+It creates a third array named crr to store all elements of both input arrays.
+
+The size of crr is the sum of the lengths of arr and brr.
+
+The program uses three variables:
+i - To access the first array.
+j - To access the second array.
+k - To insert elements into the third array.
+
+Inside the while loop, the program first checks whether elements are available in the first array. If available, it copies one element into crr.
+
+Next, it checks whether elements are available in the second array. If available, it copies one element into crr.
+
+This process continues until all elements from both arrays are copied.
+
+Finally, the merged array is displayed.
+
+Logic:
+1. Read the first array.
+2. Read the second array.
+3. Create a third array with the combined size.
+4. Initialize i, j and k to zero.
+5. Start the while loop while k is less than crr.length.
+6. Check whether elements are available in arr.
+7. If available, copy one element from arr into crr.
+8. Check whether elements are available in brr.
+9. If available, copy one element from brr into crr.
+10. Repeat until all elements are copied.
+11. Display the merged array.
+
+Condition Explanation:
+
+while (k < crr.length)
+
+Checks whether there is still space available in the third array.
+
+if (i < arr.length)
+
+Checks whether elements are remaining in the first array.
+
+If true, the next element from arr is copied into crr.
+
+if (j < brr.length)
+
+Checks whether elements are remaining in the second array.
+
+If true, the next element from brr is copied into crr.
+
+Important Variables:
+
+arr - Stores the first input array.
+
+brr - Stores the second input array.
+
+crr - Stores the merged array.
+
+i - Index used to access arr.
+
+j - Index used to access brr.
+
+k - Index used to insert elements into crr.
+
+Sample Output 1:
+
+Enter size of the array
+4
+10
+20
+30
+40
+Enter size of the array
+4
+5
+15
+25
+35
+[10, 5, 20, 15, 30, 25, 40, 35]
+
+Sample Output 2:
+
+Enter size of the array
+3
+1
+2
+3
+Enter size of the array
+3
+4
+5
+6
+[1, 4, 2, 5, 3, 6]
+
+Sample Output 3:
+
+Enter size of the array
+4
+10
+20
+30
+40
+Enter size of the array
+2
+5
+15
+[10, 5, 20, 15, 30, 40]
+
+Sample Output 4:
+
+Enter size of the array
+2
+100
+200
+Enter size of the array
+4
+10
+20
+30
+40
+[100, 10, 200, 20, 30, 40]
+
+Time Complexity:
+O(n + m) - Every element from both arrays is copied exactly once.
+
+Space Complexity:
+O(n + m) - A third array is created to store all elements.
+
+Note:
+1. The program works with equal-sized and unequal-sized arrays.
+2. The remaining elements of the longer array are copied automatically.
+3. The input arrays do not need to be sorted.
