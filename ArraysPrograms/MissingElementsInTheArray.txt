@@ -1,0 +1,108 @@
+Question:
+Write a Java program to find the missing elements between consecutive elements of an array.
+
+Explanation:
+The program reads an integer array using ArrayOperations.readArray().
+
+It uses an outer for loop to access two consecutive elements of the array.
+
+The current element is stored in variable f, and the next element is stored in variable l.
+
+An inner for loop starts from f + 1 and continues until the value becomes less than l.
+
+All the numbers between f and l are printed because these numbers are missing from the array.
+
+The process continues until all consecutive pairs of elements are checked.
+
+Logic:
+1. Read the array.
+2. Start the outer for loop from index 0.
+3. Continue until the second-last element.
+4. Store the current element in f.
+5. Store the next element in l.
+6. Start the inner loop from f + 1.
+7. Continue while j is less than l.
+8. Print each value of j.
+9. Repeat for all consecutive pairs.
+
+Condition Explanation:
+
+for (int i = 0; i < arr.length - 1; i++)
+
+This loop accesses consecutive pairs of elements.
+
+The condition arr.length - 1 ensures that arr[i+1] does not go outside the array boundary.
+
+for (int j = f + 1; j < l; j++)
+
+This loop finds all numbers between the current element and the next element.
+
+It starts from f + 1 because f itself is already present in the array.
+
+It stops before l because l is also already present in the array.
+
+Important Variables:
+
+arr - Stores the input array.
+
+f - Stores the current element.
+
+l - Stores the next element.
+
+i - Used to access consecutive array elements.
+
+j - Used to find the missing numbers between two elements.
+
+Sample Output 1:
+
+Enter size of the array
+4
+10
+13
+16
+20
+11 12 14 15 17 18 19
+
+Sample Output 2:
+
+Enter size of the array
+5
+1
+3
+5
+7
+10
+2 4 6 8 9
+
+Sample Output 3:
+
+Enter size of the array
+4
+20
+22
+25
+29
+21 23 24 26 27 28
+
+Sample Output 4:
+
+Enter size of the array
+5
+5
+6
+7
+8
+10
+9
+
+Time Complexity:
+O(n + k) - The outer loop checks consecutive elements, and the inner loops print the missing numbers. Here, n is the array length and k is the total number of missing values.
+
+Space Complexity:
+O(1) - No additional array or data structure is used.
+
+Note:
+1. The input array must be sorted in ascending order.
+2. The program finds missing numbers only between the first and last elements.
+3. It does not check for missing elements before the first element or after the last element.
+4. If two consecutive elements have no missing numbers between them, nothing is printed for that pair.
