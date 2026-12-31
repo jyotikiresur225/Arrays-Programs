@@ -1,0 +1,114 @@
+Program Name: PallindromeArray
+
+Question:
+Write a Java program to check whether the given array is a palindrome array or not.
+
+Explanation:
+
+A palindrome array is an array in which the elements remain the same when read from left to right and right to left.
+
+In this program, two index variables are used to compare elements from opposite ends of the array.
+
+Logic:
+
+1. Read the array using ArrayOperations.readArray().
+2. Initialize i = 0 to point to the first element.
+3. Initialize j = arr.length - 1 to point to the last element.
+4. Initialize a boolean variable flag = false.
+5. Use a while loop that runs as long as i is less than j.
+6. Compare the elements at arr[i] and arr[j].
+7. If both elements are equal:
+   - Increment i by 1.
+   - Decrement j by 1.
+8. If both elements are not equal:
+   - Set flag = true.
+   - Exit the loop using break.
+9. After the loop:
+   - If flag is true, print that it is not a palindrome array.
+   - Otherwise, print that it is a palindrome array.
+
+Condition Explanation:
+
+Condition 1:
+while (i < j)
+
+The loop continues until the two indexes meet or cross each other.
+
+Condition 2:
+if (arr[i] == arr[j])
+
+Checks whether the elements at the beginning and end are equal.
+
+If they are equal, the indexes move towards the center.
+
+Otherwise, the flag becomes true and the loop stops.
+
+Condition 3:
+if (flag == true)
+
+Checks whether a mismatch was found.
+
+If a mismatch was found, the array is not a palindrome.
+
+Important Variables:
+
+arr – Stores the array elements.
+
+i – Points to the first element and moves forward.
+
+j – Points to the last element and moves backward.
+
+flag – Indicates whether a mismatch was found.
+
+Sample Outputs:
+
+Output 1: Palindrome Array
+
+Enter size of the array
+5
+1
+2
+3
+2
+1
+it is a pallindrome array
+
+Output 2: Not a Palindrome Array
+
+Enter size of the array
+5
+1
+2
+3
+4
+5
+it is not a pallindrome array
+
+Output 3: Palindrome Array with Even Number of Elements
+
+Enter size of the array
+4
+1
+2
+2
+1
+it is a pallindrome array
+
+Output 4: Single Element Array
+
+Enter size of the array
+1
+7
+it is a pallindrome array
+
+Time Complexity:
+
+O(n) – In the worst case, the program compares approximately half of the array elements.
+
+Space Complexity:
+
+O(1) – Only a few variables are used apart from the input array.
+
+Conclusion:
+
+The program checks whether an array is a palindrome by comparing elements from both ends and moving towards the center.
