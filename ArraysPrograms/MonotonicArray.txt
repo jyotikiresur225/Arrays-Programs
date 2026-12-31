@@ -1,0 +1,107 @@
+Program Name: MonotonicArray
+
+Question:
+Write a Java program to check whether the given array is a monotonic array or not.
+
+Explanation:
+A monotonic array is an array in which the elements are arranged either in increasing order or in decreasing order.
+
+The array can contain equal consecutive elements.
+
+In this program, two boolean variables are used:
+1. increasing – Checks whether any element is greater than the previous element.
+2. decreasing – Checks whether any element is smaller than the previous element.
+
+Initially, both variables are assigned false.
+
+The program compares each element with the previous element using a for loop.
+
+Logic:
+
+1. Read the array using ArrayOperations.readArray().
+2. Initialize increasing and decreasing variables to false.
+3. Start the loop from index 1 because each element is compared with its previous element.
+4. If the current element is greater than the previous element, set increasing to true.
+5. If the current element is smaller than the previous element, set decreasing to true.
+6. After completing the loop:
+   - If either increasing or decreasing is false, the array is monotonic.
+   - If both are true, the array is not monotonic.
+
+Condition Explanation:
+
+Condition 1:
+if(arr[i] > arr[i-1])
+
+Checks whether the current element is greater than the previous element. If true, increasing becomes true.
+
+Condition 2:
+else if(arr[i] < arr[i-1])
+
+Checks whether the current element is smaller than the previous element. If true, decreasing becomes true.
+
+Condition 3:
+if(increasing == false || decreasing == false)
+
+The OR operator (||) checks whether at least one variable is false.
+
+If the array is only increasing, decreasing remains false.
+
+If the array is only decreasing, increasing remains false.
+
+If both remain false, all elements are equal or the array has fewer than two elements.
+
+Therefore, the array is monotonic if either variable is false.
+
+Sample Outputs:
+
+Output 1: Increasing Array
+
+Enter size of the array
+5
+1
+2
+3
+4
+5
+it is a monotonic array
+
+Output 2: Decreasing Array
+
+Enter size of the array
+5
+9
+7
+5
+3
+1
+it is a monotonic array
+
+Output 3: Non-Monotonic Array
+
+Enter size of the array
+5
+1
+3
+2
+4
+5
+it is not a monotonic array
+
+Output 4: Array with Equal Elements
+
+Enter size of the array
+4
+7
+7
+7
+7
+it is a monotonic array
+
+Time Complexity:
+O(n) – The program traverses the array once.
+
+Space Complexity:
+O(1) – Only two boolean variables are used apart from the input array.
+
+Conclusion:
+The program checks whether an array is monotonic by identifying whether it contains increasing and decreasing movements. If both movements are present, the array is not monotonic.
