@@ -1,0 +1,91 @@
+Program Name: NthLargestElementInTheArray
+
+Question:
+Write a Java program to find the Nth largest distinct element in an array using TreeSet and ArrayList.
+
+Explanation:
+
+The program finds the Nth largest element by removing duplicate elements and sorting the remaining elements in ascending order.
+
+TreeSet:
+TreeSet is used to store unique elements in ascending order. It automatically removes duplicate values.
+
+ArrayList:
+ArrayList is used to convert the TreeSet into a list so that elements can be accessed using their index.
+
+Logic:
+
+1. Declare an integer array with some elements.
+2. Initialize n with the required position of the largest element.
+3. Create a TreeSet to store unique elements in ascending order.
+4. Traverse the array using a for loop.
+5. Add every array element to the TreeSet.
+6. Print the TreeSet.
+7. Convert the TreeSet into an ArrayList.
+8. Print the ArrayList.
+9. Access the Nth largest element using:
+
+al.get(al.size() - n)
+
+10. Print the result.
+
+Important Variables:
+
+arr – Stores the original array elements.
+
+n – Represents the position of the largest element to find.
+
+ts – TreeSet that stores unique elements in ascending order.
+
+al – ArrayList that stores the sorted unique elements.
+
+Condition / Index Explanation:
+
+al.size() - n
+
+The ArrayList stores elements in ascending order, so the largest element is at the last index.
+
+For the Nth largest element, subtract n from the size of the ArrayList.
+
+For example:
+ArrayList = [1, 2, 3, 4, 5, 8]
+Size = 6
+n = 4
+
+Index = 6 - 4 = 2
+
+Element at index 2 = 3
+
+Sample Output:
+
+[1, 2, 3, 4, 5, 8]
+[1, 2, 3, 4, 5, 8]
+3
+
+Another Example:
+
+Original array = [10, 20, 30, 40, 50]
+n = 2
+
+Sorted unique elements = [10, 20, 30, 40, 50]
+
+2nd largest element = 40
+
+Important Note:
+
+1. This program finds the Nth largest distinct element, not the Nth element counting duplicates.
+2. The value of n must be greater than 0 and less than or equal to the number of unique elements.
+3. If n is invalid, the program may throw an IndexOutOfBoundsException.
+4. TreeSet automatically sorts elements in ascending order.
+
+Time Complexity:
+
+O(n log n) – Inserting all array elements into the TreeSet takes O(n log n) time in the worst case.
+
+Space Complexity:
+
+O(n) – TreeSet and ArrayList store the unique elements.
+
+Conclusion:
+
+The program uses TreeSet to remove duplicates and sort elements, then uses ArrayList indexing to find the Nth largest distinct element.
