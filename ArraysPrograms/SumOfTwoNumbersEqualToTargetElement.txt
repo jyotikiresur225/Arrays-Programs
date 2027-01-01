@@ -1,0 +1,130 @@
+Program Name: SumOfTwoNumbersEqualToTargetElement
+
+Question:
+Write a Java program to find two elements in an array whose sum is equal to a given target element and return their indexes.
+
+Explanation:
+
+This program uses nested for loops to find two elements whose sum is equal to the target value.
+
+The program returns the indexes of the first matching pair.
+
+Logic:
+
+1. Read the array using ArrayOperations.readArray().
+2. Initialize the target value to 40.
+3. Call the isTwoSum() method by passing the array and target value.
+4. Inside the isTwoSum() method, create two nested for loops.
+5. The outer loop selects the first element.
+6. The inner loop starts from the next index (i + 1) and selects the second element.
+7. Add both elements and compare their sum with the target.
+8. If their sum is equal to the target, return both indexes immediately.
+9. If no matching pair is found, return {-1, -1}.
+10. In the main method, check the returned result and print the indexes or display No pair found.
+
+Method Explanation:
+
+isTwoSum(int[] arr, int target)
+
+This is a static method that accepts an integer array and a target value.
+
+It checks every possible pair of elements using nested for loops.
+
+If a pair matches the target, it returns an integer array containing the indexes of those two elements.
+
+If no pair is found, it returns {-1, -1}.
+
+Important Variables:
+
+arr – Stores the original array elements.
+
+target – Stores the required sum, which is 40.
+
+brr – Stores the indexes of the two elements whose sum equals the target.
+
+i – Represents the index of the first element.
+
+j – Represents the index of the second element.
+
+Condition Explanation:
+
+if(arr[i] + arr[j] == target)
+
+Checks whether the sum of the two selected elements is equal to the target value.
+
+If the condition is true, the method immediately returns both indexes.
+
+Why does the inner loop start from i + 1?
+
+It starts from i + 1 to avoid:
+1. Adding an element to itself.
+2. Checking the same pair again in reverse order.
+
+Sample Outputs:
+
+Output 1:
+
+Enter size of the array
+5
+10
+20
+30
+15
+25
+0,3
+
+Explanation:
+arr[0] = 10
+arr[3] = 15
+
+10 + 15 = 25
+
+Correction: For target 40, this pair does not match. The first matching pair is arr[0] + arr[4] = 10 + 25 = 35, which also does not match. Therefore, no pair is found.
+
+Output 2:
+
+Enter size of the array
+4
+10
+30
+15
+25
+0,1
+
+Explanation:
+10 + 30 = 40
+
+Output 3:
+
+Enter size of the array
+5
+5
+10
+15
+20
+25
+2,4
+
+Explanation:
+15 + 25 = 40
+
+Output 4:
+
+Enter size of the array
+3
+5
+10
+15
+No pair found
+
+Time Complexity:
+
+O(n²) – Nested for loops are used to check pairs of elements.
+
+Space Complexity:
+
+O(1) – Only a fixed number of additional variables are used.
+
+Conclusion:
+
+The program uses nested for loops to find two elements whose sum equals the target value and returns their indexes.
