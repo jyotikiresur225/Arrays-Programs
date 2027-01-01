@@ -1,0 +1,129 @@
+Program Name: ThirdMaximumNumber
+
+Question:
+Write a Java program to find the third largest distinct element in an array.
+
+Explanation:
+
+The third largest element is the element that comes third when the distinct array elements are arranged in descending order.
+
+In this program, three variables are used to maintain the first largest, second largest and third largest elements.
+
+Logic:
+
+1. Read the array using ArrayOperations.readArray().
+2. Initialize flarge, slarge and tlarge with Long.MIN_VALUE.
+3. Traverse the array using a for loop.
+4. Compare each element with the first largest element.
+5. If the current element is greater than flarge:
+   - Assign slarge to tlarge.
+   - Assign flarge to slarge.
+   - Assign the current element to flarge.
+6. Otherwise, check whether the current element is greater than slarge and not equal to flarge.
+   - If true, assign slarge to tlarge.
+   - Assign the current element to slarge.
+7. Otherwise, check whether the current element is greater than tlarge and different from both flarge and slarge.
+   - If true, assign the current element to tlarge.
+8. After completing the loop, check whether the third largest element exists.
+9. Print the third largest element or display a message if it does not exist.
+
+Important Variables:
+
+arr – Stores the array elements.
+
+flarge – Stores the first largest element.
+
+slarge – Stores the second largest distinct element.
+
+tlarge – Stores the third largest distinct element.
+
+Why are all three variables initialized to Long.MIN_VALUE?
+
+Long.MIN_VALUE is the smallest possible long value.
+
+It is used as an initial value so that even negative integer elements can be compared correctly.
+
+It also allows the program to distinguish between an actual integer element and an uninitialized position.
+
+Condition Explanation:
+
+Condition 1:
+if(arr[i] > flarge)
+
+Checks whether the current element is greater than the first largest element.
+
+If true, the previous first largest becomes second largest, and the previous second largest becomes third largest.
+
+Condition 2:
+else if(arr[i] > slarge && arr[i] != flarge)
+
+Checks whether the current element can become the second largest distinct element.
+
+If true, the previous second largest becomes third largest.
+
+Condition 3:
+else if(arr[i] > tlarge && arr[i] != slarge && arr[i] != flarge)
+
+Checks whether the current element can become the third largest distinct element.
+
+Duplicate elements are ignored.
+
+Sample Outputs:
+
+Output 1:
+
+Enter size of the array
+5
+5
+4
+3
+2
+1
+third largest element is:3
+
+Output 2:
+
+Enter size of the array
+6
+10
+20
+30
+40
+50
+60
+third largest element is:40
+
+Output 3:
+
+Enter size of the array
+6
+5
+5
+4
+3
+2
+2
+third largest element is:3
+
+Output 4:
+
+Enter size of the array
+5
+-10
+-20
+-30
+-40
+-50
+third largest element is:-30
+
+Time Complexity:
+
+O(n) – The program traverses the array only once.
+
+Space Complexity:
+
+O(1) – Only three variables are used to maintain the largest elements.
+
+Conclusion:
+
+The program finds the third largest distinct element in an array using a single for loop without sorting the array.
