@@ -1,0 +1,143 @@
+Program Name: RemoveAnElementAtIndex
+
+Question:
+Write a Java program to remove an element from a specified index in an array without creating another array.
+
+Explanation:
+
+This program removes an element from the given index by shifting all the elements after that index one position towards the left.
+
+The same array is used to perform the deletion. No additional array is created.
+
+Logic:
+
+1. Create a Scanner object to accept the index from the user.
+2. Read the array using ArrayOperations.readArray().
+3. Ask the user to enter the index of the element to be removed.
+4. Read the index using Scanner.
+5. Check whether the given index is valid.
+6. If the index is less than 0 or greater than or equal to the array length, print "invalid index".
+7. Otherwise:
+   - Initialize j = index + 1.
+   - Use a while loop to shift the elements towards the left.
+   - Assign arr[j] to arr[j - 1].
+   - Increment j until the last element is reached.
+8. Assign 0 to the last position of the array.
+9. Print the array elements excluding the last position.
+10. Close the Scanner.
+
+Important Variables:
+
+arr – Stores the original array elements.
+
+index – Stores the position of the element to be removed.
+
+j – Used to traverse the array and shift elements towards the left.
+
+Condition Explanation:
+
+Condition 1:
+if (index < 0 || index >= arr.length)
+
+Checks whether the given index is invalid.
+
+An array index must be between 0 and arr.length - 1.
+
+Condition 2:
+while (j < arr.length)
+
+The loop continues until the last element is reached.
+
+Inside the loop:
+arr[j - 1] = arr[j];
+
+Copies the next element into the previous position, shifting elements one position towards the left.
+
+Why is 0 assigned to the last position?
+
+arr[arr.length - 1] = 0;
+
+After shifting, the last position contains a duplicate of the previous last element.
+
+Assigning 0 clears that position.
+
+The last position is excluded while printing, so the deleted array is displayed without the removed element.
+
+Sample Outputs:
+
+Output 1:
+
+Enter size of the array
+5
+1
+2
+3
+4
+5
+enter the index
+2
+1 2 4 5
+
+Explanation:
+The element 3 at index 2 is removed.
+
+Output 2:
+
+Enter size of the array
+4
+10
+20
+30
+40
+enter the index
+0
+20 30 40
+
+Explanation:
+The first element 10 is removed.
+
+Output 3:
+
+Enter size of the array
+5
+5
+10
+15
+20
+25
+enter the index
+4
+5 10 15 20
+
+Explanation:
+The last element 25 is removed.
+
+Output 4:
+
+Enter size of the array
+3
+7
+8
+9
+enter the index
+5
+invalid index
+
+Explanation:
+Index 5 is outside the valid index range of the array.
+
+Time Complexity:
+
+O(n) – In the worst case, the program shifts all elements after the specified index.
+
+Space Complexity:
+
+O(1) – The deletion is performed in the same array without creating another array.
+
+Important Note:
+
+The actual array length does not change after deletion. The program shifts the elements, assigns 0 to the last position and prints only the remaining elements.
+
+Conclusion:
+
+The program removes an element at a specified index by shifting the subsequent elements towards the left without creating another array.
